@@ -60,7 +60,7 @@
     "rewire": "^4.0.1",
     "serve-static-restify": "^3.0.0",
     "util": "0.10.3",
-    "uuid": "3.1.0",
+    "uuid": "14.0.0",
     "validate.js": "0.12.0",
     "winston": "^3.1.0"
   },
